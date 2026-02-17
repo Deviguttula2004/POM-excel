@@ -1,0 +1,4 @@
+pom_pages/googlesearchpages.class
+testcases/searchpages.class
+pom_pages/loginpage.class
+testcases/loginpagetest.class
